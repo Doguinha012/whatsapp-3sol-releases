@@ -2,11 +2,11 @@
 
 <img src="assets/logo.gif" alt="WhatsApp 3 Sol Logo" width="128" />
 
-# ☀️ WhatsApp 3 Sol — Finally Tests Versão 3.7.2
+# ☀️ Whatsapp 3Sol 1.67
 
-**Aplicativo desktop multi-contas para Windows baseado no WhatsApp Web, com sessões isoladas, privacidade granular, fixação ilimitada de conversas, transcrição 100% offline, equalizador e efeitos de voz ao vivo.**
+**Aplicativo desktop multi-contas para Windows baseado no WhatsApp Web, com sessões isoladas, privacidade granular, fixação ilimitada de conversas, eventos sazonais, inventário/conquistas, transcrição 100% offline e personalização visual completa.**
 
-[![Version](https://img.shields.io/badge/versão-3.7.2-f97316?style=for-the-badge)](https://github.com/Doguinha012/whatsapp-3sol-releases/releases)
+[![Version](https://img.shields.io/badge/versão-1.67_(updater_v3.8.0)-f97316?style=for-the-badge)](https://github.com/Doguinha012/whatsapp-3sol-releases/releases)
 [![Platform](https://img.shields.io/badge/Windows-x64-0078D6?style=for-the-badge&logo=windows)](#)
 [![Clematis](https://img.shields.io/badge/Clematis_Player-GitHub-6366f1?style=for-the-badge)](https://github.com/Doguinha012/Clematis-Player)
 
@@ -14,14 +14,45 @@
 
 ---
 
-## ☀️ Atualização Especial Bad Sun & Imersão *Voices of the Void* (`v3.7.2`)
+## 🎉 Novidades da Versão — Whatsapp 3Sol 1.67 (Build Interno `v3.8.0`)
+
+> [!NOTE]
+> Para manter a atualização automática funcionando para quem já usa a versão `3.7.2`, o nome exibido e de lançamento é **Whatsapp 3Sol 1.67**, enquanto a versão interna comparada pelo atualizador é **`3.8.0`** (`> 3.7.2`).
+
+### ✨ Eventos, Check-in, Moedas & Lojas
+- **Central de Eventos & Lojas:** Novo botão **Eventos** na barra superior com lista de eventos ativos/descobertos, status claro e carteira própria com **Zaps** + moedas exclusivas de cada evento (**Moeda de Natal**, **Moeda da Virada** e **Moeda do Bad Sun**).
+- **Check-in Diário:** Resgate diário progressivo em calendário próprio com recompensas em **Zaps** e moedas do evento, bônus de dias especiais e conquista de participação completa (quem já resgatou em dias anteriores mantém todo o saldo e histórico intactos).
+- **Lojas Exclusivas & Posse Real (`Você já tem`):** Compre temas e efeitos visuais permanentes, além de itens decorativos únicos que travam automaticamente em **Você já tem** após a compra, sem duplicar no inventário nem cobrar em clique duplo. Itens gratuitos essenciais exibem ícone de presente até o resgate.
+
+### 🎒 Inventário, Conquistas & Decoração de Tela
+- **Inventário & Conquistas Versionados:** Mochila persistente em arquivo dedicado (protegida contra resets comuns), sem pontuação artificial (`pts`), filtros de conquistas por categoria e descrição oculta (`???`) até a conquista ser desbloqueada.
+- **Decorar Tela com Grade & Encaixe Inteligente:** Posicione itens colecionáveis e **Luzinhas de Natal** com física de corda, vento sincronizado e caixinha controladora de modos (`Aleatório`, `Normal`, `Festa`, `Cor Única`, `Onda`, `Respiração`, `Vagalume` e `Desligado`). Inclui **Grade / Encaixe inteligente** com guias visuais de alinhamento (segure `Alt` para posicionar livremente).
+- **Envio como Figurinha:** Itens colecionáveis selecionados permitem envio seguro para a conversa aberta após confirmação explícita.
+
+### 🎄 Natal do 3Sol (`19/12 – 30/12`), 🎆 Ano Novo (`30/12 – 08/01`) & ☀️ Bad Sun
+- **Natal do 3Sol:** Começa em **19/12** com check-in de **19/12 a 30/12** (preservando normalmente qualquer resgate anterior de 18/12). Traz tema natalino desbloqueável, gorros festivos em avatares circulares, neve em cristais acumulada e arrastável para fora da tela e surpresa interativa em **25/12** com presentes em alturas ajustadas e troféu com som clássico.
+- **Ano Novo & Virada:** Contagem regressiva no cabeçalho, transição automática da virada `00:00` pelo relógio do sistema (uma única vez por edição) com confetes e fogos, **Champanhe colecionável** estourável e efeito visual bêbado com desfoque suave e saída limpa no `Esc`.
+- **Bad Sun:** Nome padronizado apenas como **Bad Sun**, com precedência visual no dia 24, sons temáticos restritos ao evento ativo e paralaxe em camadas corrigido também para quem usa papel de parede personalizado.
+
+### 🎞️ Figurinhas com Áudio & Melhorias de Interface
+- **Figurinhas com Áudio:** Detecção e controles configuráveis (`Manual`, `Ao passar o mouse`, `Última visível`, `Todas visíveis`), suporte a exportação local em `.mp4`, `.gif` e `.mp3`, além de aviso honesto quando o WhatsApp Web mantém a mídia bloqueada até o primeiro toque manual.
+- **Organização Geral:** Barra superior unificada, **Configurações** com menu lateral e busca global (`Ctrl+K`), **Mensagens assistidas** (sem envio automático), tela inicial animada exclusiva do 3Sol, selo de não lidas ignorando arquivadas e janelas fixáveis no topo.
+
+### 🚧 Em Desenvolvimento (WIP / Pode Ficar Pronto em Breve)
+- **Criador de Figurinhas com Som (WIP):** Ferramenta já utilizável em *Ferramentas* para importar imagem/GIF/WebP/vídeo curto/áudio/microfone, editar `512×512`, exportar WebP/PNG/MP4/`.opus` e gerenciar biblioteca local, em acabamento contínuo para futuras melhorias.
+- **Ganho de Zaps/moedas por mensagem enviada & gatilho *"Então é Natal"* (WIP):** Em validação final junto às mudanças recentes do DOM do WhatsApp Web; pode ficar pronto em breve. **Enquanto isso, você já recebe Zaps e moedas normalmente pelos check-ins e participação nos eventos!**
+
+---
+
+## ☀️ Atualização Anterior (`v3.7.2`) — Bad Sun & *Voices of the Void*
 
 - **🌌 Paralaxe em Camadas no Chat + Censura Travada com o Sol:** Fundo, silhuetas e Sol agora reagem com profundidades diferentes ao movimento do mouse, mantendo a censura pixel a pixel alinhada ao Sol e acima de todas as camadas (`z-index: 999999`).
 - **🔤 Glitch de Textos dentro do WhatsApp Web:** Efeito proporcional de troca rápida e deformação visual de caracteres estendido também às conversas, contatos e menus do WhatsApp Web (preservando a caixa de digitação).
 - **🔊 Segurança de Áudio ao Abrir Tampa / Reiniciar & Reverb Geral:**
   - `Meta Paranoia` (loop) e `Sirene` (1× por abertura do app no dia 24) recuperam automaticamente via `powerMonitor` (`resume`/`unlock-screen`), `focus` e watchdog de suspensão.
   - Reverb de bunker aplicado a áudios do WhatsApp (`<audio>`/`<video>`), notificações (`votv_email.ogg` obrigatório no Bad Sun), cliques em chaves/botões (`votv_flashlight.ogg`) e efeitos especiais VotV (`pcStartup`/`pcShutdown`, `turnon`/`turnoff`) — mantendo Meta Paranoia e Sirene sem reverb.
-- **🔒 Trava do Dia 24 & Easter Egg `powerDown`:** No dia 24 não é possível desligar o evento (a chave retorna sozinha); abrir os contatos `+55 27 99612-7513` ou `+55 27 99759-1059` (sob qualquer nome) dispara o som `powerDown`.
+- **🔒 Trava do Dia 24 & Easter Egg `powerDown`:** No dia 24 não é possível desligar o evento (a chave retorna sozinha); abrir contatos configurados localmente em `easter-egg-contacts.json` (arquivo opcional na pasta de dados do usuário, fora do repositório) dispara o som `powerDown`.
+- **🎵 Créditos de Áudios Públicos:** Efeitos sonoros e clipes sazonais/easter-eggs obtidos do acervo público **MyInstants** e efeitos *Voices of the Void* — todos empacotados apenas para uso recreativo offline no cliente.
 
 ---
 
